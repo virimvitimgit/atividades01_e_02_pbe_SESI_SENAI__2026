@@ -2,14 +2,14 @@ const express = require('express')
 const clubes = require('../dados.json')
 
 const calcularJogos = ()=>{
-    clubes.forEach(p=>{
-        p.jogos = p.derrotas + p.vitorias + p.empates
+    clubes.forEach(c=>{
+        c.jogos = c.derrotas + c.vitorias + c.empates
     })
 }
 
 const calcularPontos = ()=>{
-    clubes.forEach(p=>{
-        p.pontos = (p.vitorias * 2) + p.empates
+    clubes.forEach(c=>{
+        c.pontos = (c.vitorias * 3) + c.empates
     })
 }
 

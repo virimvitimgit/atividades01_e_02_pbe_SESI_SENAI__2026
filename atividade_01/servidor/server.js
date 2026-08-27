@@ -2,8 +2,8 @@ const express = require('express')
 const consultas = require('../dados.json')
 
 const calcularIMC = ()=>{
-    consultas.forEach(p=>{
-        p.imc = p.altura * p.altura
+    consultas.forEach(n=>{
+        n.imc = n.altura * n.altura
     })
 }
 
