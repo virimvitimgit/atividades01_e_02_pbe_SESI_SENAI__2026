@@ -9,7 +9,7 @@ const calcularJogos = ()=>{
 
 const calcularPontos = ()=>{
     clubes.forEach(p=>{
-        p.pontos = (p.vitorias * 2) + p.empates
+        p.pontos = (p.vitorias * 3) + p.empates
     })
 }
 
