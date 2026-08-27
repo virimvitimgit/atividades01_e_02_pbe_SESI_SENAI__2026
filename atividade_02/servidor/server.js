@@ -8,8 +8,13 @@ const calcularJogos = ()=>{
 }
 
 const calcularPontos = ()=>{
+<<<<<<< HEAD
     clubes.forEach(c=>{
         c.pontos = (c.vitorias * 3) + c.empates
+=======
+    clubes.forEach(p=>{
+        p.pontos = (p.vitorias * 3) + p.empates
+>>>>>>> d2cc5f41b87cd3ba5476e3393722e7b11e8d32d0
     })
 }
 
